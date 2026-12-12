@@ -54,9 +54,6 @@
 <h2 align="center">✦ GitHub Stats ✦</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DecentralAbhi&show_icons=true&include_all_commits=true&count_private=true&card_width=495&bg_color=0d0221&title_color=ff6b35&icon_color=ffd166&text_color=f4e9ff&border_color=3a1c71" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DecentralAbhi&layout=compact&card_width=495&bg_color=0d0221&title_color=ff6b35&text_color=f4e9ff&border_color=3a1c71" />
   <br>
   <img src="https://streak-stats.demolab.com?user=DecentralAbhi&background=0D0221&ring=FF6B35&fire=FFD166&currStreakLabel=FF6B35&currStreakNum=F4E9FF&sideLabels=FF6B35&sideNums=F4E9FF&dates=B8A1D9&border=3A1C71&width=495" />
 </p>
